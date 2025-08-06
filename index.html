@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBoard - Student Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1><i class="fas fa-graduation-cap"></i> EduBoard</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active">
+                        <a href="#"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-book"></i> Subjects</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-calendar-check"></i> Attendance</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-user"></i> Profile</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <h2>Student Dashboard</h2>
+                </div>
+                <div class="header-right">
+                    <div class="notification">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img class="student-avatar" src="https://res.cloudinary.com/dmignugd8/image/upload/v1754315133/Screenshot_2025-08-04_191441_jfqku2.png" alt="Student Avatar">
+                        <span>John Doe</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Overview Cards -->
+            <section class="overview-cards">
+                <div class="card">
+                    <div class="card-icon" style="background-color: #e3f2fd;">
+                        <i class="fas fa-star" style="color: #2196f3;"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>3.8</h3>
+                        <p>GPA</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon" style="background-color: #e8f5e9;">
+                        <i class="fas fa-calendar-check" style="color: #4caf50;"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>92%</h3>
+                        <p>Attendance</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon" style="background-color: #fff3e0;">
+                        <i class="fas fa-tasks" style="color: #ff9800;"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>5</h3>
+                        <p>Assignments Due</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon" style="background-color: #f3e5f5;">
+                        <i class="fas fa-award" style="color: #9c27b0;"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>48</h3>
+                        <p>Total Credits</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Table -->
+            <section class="progress-section">
+                <h3 class="section-title">Subject Progress</h3>
+                <div class="progress-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Instructor</th>
+                                <th>Progress</th>
+                                <th>Grade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Mathematics</td>
+                                <td>Dr. Smith</td>
+                                <td>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%; background-color: #4caf50;"></div>
+                                    </div>
+                                    <span>85%</span>
+                                </td>
+                                <td>A</td>
+                            </tr>
+                            <tr>
+                                <td>Computer Science</td>
+                                <td>Prof. Johnson</td>
+                                <td>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 72%; background-color: #2196f3;"></div>
+                                    </div>
+                                    <span>72%</span>
+                                </td>
+                                <td>B+</td>
+                            </tr>
+                            <tr>
+                                <td>Physics</td>
+                                <td>Dr. Williams</td>
+                                <td>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 68%; background-color: #ff9800;"></div>
+                                    </div>
+                                    <span>68%</span>
+                                </td>
+                                <td>B</td>
+                            </tr>
+                            <tr>
+                                <td>Literature</td>
+                                <td>Prof. Brown</td>
+                                <td>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 90%; background-color: #9c27b0;"></div>
+                                    </div>
+                                    <span>90%</span>
+                                </td>
+                                <td>A</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Upcoming Deadlines and Profile -->
+            <section class="bottom-section">
+                <!-- Upcoming Deadlines -->
+                <div class="deadlines">
+                    <h3 class="section-title">Upcoming Deadlines</h3>
+                    <div class="deadline-list">
+                        <div class="deadline-item">
+                            <div class="date-badge">
+                                <span class="day">15</span>
+                                <span class="month">MAR</span>
+                            </div>
+                            <div class="deadline-info">
+                                <h4>Linear Algebra Assignment</h4>
+                                <p>Mathematics</p>
+                            </div>
+                        </div>
+                        <div class="deadline-item">
+                            <div class="date-badge">
+                                <span class="day">18</span>
+                                <span class="month">MAR</span>
+                            </div>
+                            <div class="deadline-info">
+                                <h4>Database Design Project</h4>
+                                <p>Computer Science</p>
+                            </div>
+                        </div>
+                        <div class="deadline-item">
+                            <div class="date-badge">
+                                <span class="day">22</span>
+                                <span class="month">MAR</span>
+                            </div>
+                            <div class="deadline-info">
+                                <h4>Modern Literature Essay</h4>
+                                <p>Literature</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Profile -->
+                <div class="profile-card">
+                    <h3 class="section-title">Student Profile</h3>
+                    <div class="profile-content">
+                        <div class="profile-avatar">
+                            <img src="https://res.cloudinary.com/dmignugd8/image/upload/v1754315133/Screenshot_2025-08-04_191441_jfqku2.png" alt="Student Avatar">
+                        </div>
+                        <div class="profile-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Name:</span>
+                                <span class="detail-value">John Doe</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Roll No:</span>
+                                <span class="detail-value">ST2021001</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email:</span>
+                                <span class="detail-value">john.doe@university.edu</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">College:</span>
+                                <span class="detail-value">Tech University</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Department:</span>
+                                <span class="detail-value">Computer Science</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
